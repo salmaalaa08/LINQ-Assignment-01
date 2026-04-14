@@ -1,0 +1,14 @@
+/Users/salmaalaa/Backend/LINQ01/bin/Debug/net10.0/LINQ01
+/Users/salmaalaa/Backend/LINQ01/bin/Debug/net10.0/LINQ01.deps.json
+/Users/salmaalaa/Backend/LINQ01/bin/Debug/net10.0/LINQ01.runtimeconfig.json
+/Users/salmaalaa/Backend/LINQ01/bin/Debug/net10.0/LINQ01.dll
+/Users/salmaalaa/Backend/LINQ01/bin/Debug/net10.0/LINQ01.pdb
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.AssemblyInfoInputs.cache
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.AssemblyInfo.cs
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.csproj.CoreCompileInputs.cache
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.dll
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/refint/LINQ01.dll
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.pdb
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/LINQ01.genruntimeconfig.cache
+/Users/salmaalaa/Backend/LINQ01/obj/Debug/net10.0/ref/LINQ01.dll
